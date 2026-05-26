@@ -130,10 +130,11 @@ app.use('/v1/search',validateToken,proxy(process.env.SEARCH_SERVICE_URL,{
 
 
 
+// Health check route
+app.get('/health', (req, res) => res.status(200).json({ status: 'OK' }));
+
 app.use(errorHandler);
 
-app.listen(PORT,()=>logger.info(`api gateway running on port ${PORT}`));
-app.listen(PORT,()=>logger.info(`Identity service running on port ${process.env.IDENTITY_SERVICE_URL}`));
-app.listen(PORT,()=>logger.info(`post service running on port ${process.env.POST_SERVICE_URL}`));
-app.listen(PORT,()=>logger.info(`media service running on port ${process.env.MEDIA_SERVICE_URL}`));
-app.listen(PORT,()=>logger.info(`search service running on port ${process.env.SEARCH_SERVICE_URL}`));
+app.listen(PORT, '0.0.0.0', () => {
+    logger.info(`api gateway running on port ${PORT}`);
+});

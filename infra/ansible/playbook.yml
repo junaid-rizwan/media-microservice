@@ -1,0 +1,42 @@
+- name: Configure EC2 Server
+  hosts: servers
+  become: yes
+
+  tasks:
+
+    - name: Update apt packages
+      apt:
+        update_cache: yes
+
+    - name: Install Docker
+      apt:
+        name: docker.io
+        state: present
+
+    - name: Install Docker Compose
+      apt:
+        name: docker-compose
+        state: present
+
+    - name: Start Docker
+      service:
+        name: docker
+        state: started
+        enabled: yes
+
+    - name: Add ubuntu user to docker group
+      user:
+        name: ubuntu
+        groups: docker
+        append: yes
+
+    - name: Clone repository
+      git:
+        repo: "https://github.com/junaid-rizwan/media-microservice.git"
+        dest: /home/ubuntu/microservices-app
+        version: main
+
+    - name: Start application using Docker Compose
+      command:
+        cmd: docker-compose up -d
+        chdir: /home/ubuntu/microservices-app

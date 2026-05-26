@@ -72,12 +72,15 @@ app.use("/api/auth/register", apiRateLimiter);
 
 app.use("/api/auth", userRoutes);
 
+// Health check route
+app.get('/api/auth/health', (req, res) => res.status(200).json({ status: 'OK' }));
+
 app.use(errorHandler);
 
 
 
 
-app.listen(PORT, () => logger.info(`identity service running on port ${PORT}`));
+app.listen(PORT, '0.0.0.0', () => logger.info(`identity service running on port ${PORT}`));
 
 process.on('unhandledRejection', (reason, promise) => {
     logger.error('Unhandled Rejection at:', promise, 'Reason:', reason);

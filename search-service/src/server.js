@@ -30,9 +30,8 @@ app.use(express.json());
 
 app.use("/api/search", searchRoutes);
 
-
-
-
+// Health check route
+app.get('/api/search/health', (req, res) => res.status(200).json({ status: 'OK' }));
 
 app.use(errorHandler);
 
@@ -42,8 +41,8 @@ async function startServer() {
 
         await consumeEvent('post.create', searchEventHandler)
 
-        app.listen(PORT, () => {
-            logger.info(`Post service running on port ${PORT}`)
+        app.listen(PORT, '0.0.0.0', () => {
+            logger.info(`Search service running on port ${PORT}`)
         })
     } catch (error) {
         logger.error("Failed to start server", error)

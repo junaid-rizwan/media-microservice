@@ -1,0 +1,584 @@
+{"level":"info","message":"Server is running on port 3004","service":"media-service","timestamp":"2026-01-01T15:02:56.117Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T15:02:57.349Z"}
+{"level":"info","message":"Server is running on port 3004","service":"media-service","timestamp":"2026-01-01T15:02:57.351Z"}
+{"level":"info","message":"Server is running on port 3004","service":"media-service","timestamp":"2026-01-01T15:03:30.620Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T15:03:33.283Z"}
+{"level":"info","message":"Server is running on port 3004","service":"media-service","timestamp":"2026-01-01T15:03:33.285Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T15:03:44.209Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T15:03:47.828Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T15:03:47.830Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T16:43:34.910Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T16:43:38.505Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T16:43:38.507Z"}
+{"level":"error","message":"Upload error Multipart: Boundary not found","service":"media-service","stack":"Error: Multipart: Boundary not found\n    at new Multipart (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/busboy/lib/types/multipart.js:233:13)\n    at getInstance (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/busboy/lib/index.js:33:12)\n    at module.exports (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/busboy/lib/index.js:56:10)\n    at multerMiddleware (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/multer/lib/make-middleware.js:38:16)\n    at /Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/src/routes/mediaRoutes.js:20:5\n    at Layer.handleRequest (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/router/lib/route.js:157:13)\n    at authMiddleware (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/src/middleware/authMiddleware.js:14:5)\n    at Layer.handleRequest (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/media-service/node_modules/router/lib/route.js:157:13)","timestamp":"2026-01-01T16:51:23.780Z"}
+{"level":"info","message":"Uploading media","service":"media-service","timestamp":"2026-01-01T16:52:04.818Z"}
+{"level":"info","message":"Media uploaded successfully","service":"media-service","timestamp":"2026-01-01T16:52:09.554Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:34:46.703Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:34:47.557Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:34:47.558Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:50:58.147Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:50:59.157Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:50:59.160Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:58:31.160Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:58:37.331Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:58:37.333Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:01.917Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:04.129Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:14.616Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:59:15.414Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:15.416Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:17.787Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:59:19.036Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:19.038Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:41.478Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:59:42.642Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:42.644Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:44.039Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T17:59:48.162Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T17:59:48.165Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:14.132Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:28.344Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:30.477Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:00:34.787Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:34.789Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:52.074Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:00:53.111Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:00:53.113Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:07.760Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:02:14.898Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:14.900Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:25.930Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:27.962Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:02:29.782Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:29.785Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:34.362Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:02:35.266Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:35.269Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:02:59.750Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:01.014Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:05.763Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:03:10.609Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:10.612Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:14.923Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:38.946Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:40.565Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:43.066Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:45.410Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:46.479Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:52.296Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:03:55.891Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:04:00.380Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:00.405Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:08.354Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:10.763Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:04:18.894Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:18.895Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:19.494Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:31.166Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:36.089Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:40.511Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:42.104Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:45.425Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:04:49.905Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:04:49.915Z"}
+{"level":"info","message":"Uploading media","service":"media-service","timestamp":"2026-01-01T18:08:00.209Z"}
+{"level":"info","message":"Media uploaded successfully","service":"media-service","timestamp":"2026-01-01T18:08:03.713Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:11:45.636Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:11:50.588Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:11:50.589Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:11:53.760Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:12:01.869Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:12:02.759Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:12:02.760Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:12:03.226Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:12:05.093Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:12:05.096Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:23:54.791Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:23:55.880Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:23:55.882Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:12.106Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:13.302Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:13.304Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:24.720Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:26.016Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:26.018Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:31.726Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:32.565Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:32.565Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:33.554Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:34.500Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:34.519Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:35.641Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:36.704Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:36.705Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:39.639Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:40.424Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:40.425Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:46.754Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:47.907Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:47.909Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:48.781Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:49.697Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:49.698Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:51.479Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:25:53.348Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:25:53.351Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:01.447Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:02.261Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:02.263Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:07.722Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:08.484Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:08.485Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:10.919Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:11.739Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:11.740Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:13.509Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:14.422Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:14.424Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:18.470Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:19.266Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:19.268Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:20.540Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:21.891Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:21.893Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:25.928Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:26.895Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:26.896Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:33.913Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:34.872Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:35.852Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:35.855Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:50.486Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:51.466Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:51.467Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:53.283Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:54.524Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:54.525Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:55.389Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:56.455Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:56.456Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:56.776Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:26:57.795Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:57.796Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:26:59.070Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:00.346Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:00.347Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:42.737Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:43.607Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:43.609Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:46.296Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:47.255Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:47.258Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:48.388Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:49.213Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:50.004Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:50.005Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:52.738Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:53.768Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:53.769Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:58.025Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:27:58.806Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:27:58.807Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:00.461Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:01.398Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:01.404Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:09.154Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:10.002Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:10.003Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:13.635Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:14.468Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:14.469Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:15.679Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:16.528Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:16.529Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:19.513Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:21.012Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:21.013Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:22.990Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:23.764Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:23.765Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:25.941Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:28:26.749Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:28:26.752Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:10.557Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:29:11.580Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:11.582Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:13.203Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:15.294Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:16.554Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:18.345Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:29:20.546Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:20.548Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:21.598Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:26.390Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:29.600Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:31.388Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:32.666Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:43.180Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:29:44.827Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:30:14.212Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:30:14.215Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:30:55.786Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:01.295Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:02.279Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:02.280Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:03.471Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:04.451Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:04.452Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:04.908Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:05.784Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:05.784Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:06.621Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:07.932Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:08.685Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:08.686Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:09.468Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:10.236Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:10.237Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:13.530Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:14.773Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:14.775Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:16.252Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:18.076Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:18.078Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:19.595Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:20.691Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:20.691Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:21.240Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:25.817Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:25.818Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:26.407Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:27.360Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:27.362Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:28.082Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:28.815Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:28.816Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:29.621Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:30.862Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:30.865Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:37.516Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:38.399Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:38.400Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:42.917Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:43.807Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:43.808Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:47.057Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:48.307Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:48.308Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:51.175Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:54.551Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:54.552Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:55.485Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:56.871Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:56.872Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:57.212Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:31:58.089Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:58.089Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:31:59.761Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:01.854Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:05.684Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:06.742Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:06.743Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:26.428Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:27.137Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:27.138Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:32.754Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:33.903Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:34.587Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:34.589Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:36.122Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:37.043Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:37.044Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:37.726Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:38.607Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:38.608Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:41.445Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:42.435Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:42.436Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:48.238Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:49.019Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:49.020Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:49.731Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:32:51.290Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:32:51.291Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:33:02.468Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:33:03.142Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:33:03.143Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:33:24.556Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:33:25.303Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:33:25.304Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:34:48.156Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:34:49.760Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:34:50.438Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:34:50.440Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:34:52.936Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:34:53.926Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:34:53.928Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:09.179Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:09.944Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:09.945Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:15.994Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:16.642Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:16.643Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:18.554Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:19.552Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:19.553Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:20.614Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:21.445Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:21.447Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:24.241Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:25.650Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:25.651Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:37.363Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:38.307Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:39.022Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:39.024Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:40.647Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:41.936Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:41.937Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:49.281Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:51.915Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:51.916Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:52.781Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:53.990Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:55.450Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:55.451Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:55.879Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:35:56.991Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:35:56.992Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:36:03.137Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:36:03.143Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:36:24.390Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:36:24.397Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:36:52.278Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:36:52.285Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:36:56.136Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:36:56.140Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:36:58.340Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:36:58.346Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:07.751Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:07.755Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:14.897Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:14.899Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:21.009Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:21.012Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:23.201Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:23.207Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:26.823Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:26.827Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:28.004Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:28.007Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:29.464Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:29.471Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:40.724Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:40.727Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:52.917Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:52.919Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:37:56.341Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:37:56.363Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:38:14.475Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:38:14.478Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:38:18.178Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:38:18.182Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:38:55.290Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:38:55.294Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:05.401Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:05.403Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:11.624Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:11.638Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:16.626Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:16.630Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:19.896Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:19.900Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:24.826Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:24.829Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:26.505Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:26.515Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:35.264Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:35.267Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:36.379Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:36.411Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:38.217Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:38.224Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:39:58.730Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:39:58.738Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:40:42.681Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:40:42.687Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:40:48.810Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:40:48.814Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:40:51.213Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:40:52.429Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:22.997Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:28.988Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:41:29.096Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:41:29.097Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:41:29.846Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:41:29.848Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:36.109Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:37.005Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:41.446Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:41:54.444Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:41:54.460Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:41:54.461Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:41:57.748Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:41:57.750Z"}
+{"level":"info","message":"Uploading media","service":"media-service","timestamp":"2026-01-01T18:45:28.904Z"}
+{"level":"info","message":"Media uploaded successfully","service":"media-service","timestamp":"2026-01-01T18:45:34.243Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:18.054Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:18.078Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:18.079Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:22.107Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:22.114Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:22.115Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:29.181Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:29.190Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:29.191Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:32.208Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:32.218Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:32.219Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:54:33.582Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:33.586Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:37.221Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:37.234Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:37.235Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:54:37.979Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:37.980Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:44.590Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:44.603Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:44.604Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:54:47.599Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:47.603Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:54:48.708Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:54:48.715Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:48.716Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:54:49.552Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:54:49.566Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:55:21.716Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:55:21.731Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:55:21.732Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:12.947Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:12.962Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:12.963Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:14.149Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:14.151Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:17.350Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:17.360Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:17.361Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:18.195Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:18.196Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:19.900Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:19.910Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:19.912Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:20.691Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:20.693Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:23.152Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:23.160Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:23.161Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:24.253Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:24.254Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:25.033Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:25.042Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:25.043Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:26.371Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:26.372Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:27.038Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:27.049Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:27.050Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:29.690Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:29.693Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:56:39.074Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:56:39.084Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:39.085Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:56:39.846Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:56:39.847Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:57:16.868Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:57:16.880Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:57:16.881Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:57:17.960Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:57:17.961Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:57:36.185Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:57:36.198Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:57:36.199Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:57:37.239Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:57:37.240Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:58:15.208Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:58:15.218Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:15.219Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:58:16.012Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:16.013Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:58:34.415Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:58:34.428Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:34.429Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:58:36.308Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:58:36.317Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:36.319Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:58:44.833Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:58:44.842Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:44.843Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:58:49.656Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:58:49.657Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:01.808Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:01.817Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:01.818Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:02.564Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:02.565Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:19.528Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:19.538Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:19.540Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:20.575Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:20.575Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:22.194Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:22.207Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:22.208Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:22.996Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:22.998Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:24.439Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:24.448Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:24.449Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:25.268Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:25.269Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:26.498Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:26.505Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:26.507Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:34.013Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:34.016Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:46.432Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:46.446Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:46.447Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:48.701Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:48.709Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:48.710Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:50.466Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:50.467Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:51.407Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:51.417Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:51.418Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:52.891Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:52.898Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:52.899Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:55.503Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:55.512Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:55.513Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T18:59:56.575Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:56.577Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T18:59:59.616Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T18:59:59.625Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T18:59:59.626Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T19:00:01.365Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T19:00:01.366Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T19:00:09.634Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T19:00:09.642Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T19:00:09.643Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T19:00:10.412Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T19:00:10.413Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"media-service","timestamp":"2026-01-01T19:00:11.547Z"}
+{"level":"info","message":"Event consumed from RabbitMQ","routingKey":"post.delete","service":"media-service","timestamp":"2026-01-01T19:00:11.639Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T19:00:11.640Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2026-01-01T19:00:12.367Z"}
+{"level":"info","message":"Server is running on port 3003","service":"media-service","timestamp":"2026-01-01T19:00:12.369Z"}
+{"level":"info","message":"Uploading media","service":"media-service","timestamp":"2026-01-01T19:04:23.977Z"}
+{"level":"info","message":"Media uploaded successfully","service":"media-service","timestamp":"2026-01-01T19:04:29.806Z"}
+{"level":"info","message":"Uploading media","service":"media-service","timestamp":"2026-01-01T19:06:46.213Z"}
+{"level":"info","message":"Media uploaded successfully","service":"media-service","timestamp":"2026-01-01T19:06:51.413Z"}
+{"level":"info","message":"Media deleted from cloudinary","result":"ok","service":"media-service","timestamp":"2026-01-01T19:08:29.245Z"}
+{"$__":{"activePaths":{"paths":{"__v":"init","_id":"init","createdAt":"init","mimeType":"init","originalName":"init","publicId":"init","updatedAt":"init","url":"init","userId":"init"},"states":{"init":{"__v":true,"_id":true,"createdAt":true,"mimeType":true,"originalName":true,"publicId":true,"updatedAt":true,"url":true,"userId":true},"require":{}}},"skipId":true},"$isNew":false,"_doc":{"__v":0,"_id":"6956c53dd5c8d844d7d87d38","createdAt":"2026-01-01T19:04:29.705Z","mimeType":"image/png","originalName":"dr_nikita_bharadia.png","publicId":"erkmrrs5iu8lecaljnrn","updatedAt":"2026-01-01T19:04:29.705Z","url":"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767294269/erkmrrs5iu8lecaljnrn.png","userId":"6955024d0b86a3c9989f73f5"},"level":"info","message":"Media deleted successfully","service":"media-service","timestamp":"2026-01-01T19:08:29.330Z"}

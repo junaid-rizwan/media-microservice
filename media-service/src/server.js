@@ -14,10 +14,9 @@ const PORT=process.env.PORT||3003;
 
 mongoose.connect(process.env.MONGO_URI).then(()=>{
     logger.info("Connected to MongoDB");
-    app.listen(PORT,()=>{
-        logger.info(`Server is running on port ${PORT}`);
-    })
-})
+}).catch((error) => {
+    logger.error("Failed to connect to MongoDB", error);
+});
 
 app.use(cors());
 app.use(helmet());
@@ -25,6 +24,9 @@ app.use(express.json());
 
 
 app.use("/api/media",mediaRoutes);
+
+// Health check route
+app.get('/api/media/health', (req, res) => res.status(200).json({ status: 'OK' }));
 
 async function startServer() {
     try{
@@ -35,7 +37,7 @@ async function startServer() {
         await consumeEvent("post.delete",handlePostDelete)
 
 
-        app.listen(PORT,()=>{
+        app.listen(PORT, '0.0.0.0', ()=>{
             logger.info(`Server is running on port ${PORT}`);
         })
 

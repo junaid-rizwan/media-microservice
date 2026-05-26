@@ -1,0 +1,669 @@
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T10:52:35.112Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T10:52:35.114Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T10:53:50.912Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T10:53:50.914Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T10:54:19.557Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T10:54:19.559Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T10:55:39.430Z"}
+{"level":"error","message":"proxy error ","service":"api_gateway","timestamp":"2025-12-31T10:55:39.436Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T10:59:04.536Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"\\\"username\\\" is required\"}","service":"api_gateway","timestamp":"2025-12-31T10:59:04.560Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T10:59:38.173Z"}
+{"level":"info","message":"proxy response {\"success\":true,\"message\":\"User registered successfully\",\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDIxYTBiODZhM2M5OTg5ZjczZjAiLCJ1c2VybmFtZSI6Imp1bmFpZHJpendhbiIsImVtYWlsIjoianVucml6QGdtYWlsLmNvbSIsImlhdCI6MTc2NzE3ODc3OCwiZXhwIjoxNzY3MTgyMzc4fQ.auIfbzeJlcZ0evsTwpn425hbRqY6bQe5Y6IaXeAUCDg\",\"refreshToken\":\"c09fa5871b72a034c1a90eee4c33dc59c50f2b3cddd4274fdc2b4a75bd4b75e6a873e0299fb3bb5a\"}","service":"api_gateway","timestamp":"2025-12-31T10:59:38.514Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T11:00:15.456Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T11:00:15.458Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T11:00:29.384Z"}
+{"level":"info","message":"proxy response {\"success\":true,\"message\":\"User registered successfully\",\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcxNzg4MjksImV4cCI6MTc2NzE4MjQyOX0.6IVTLjQkuF1QMRUr13ZPT1omMTk3dn-2ky7NQWRnsfg\",\"refreshToken\":\"edb9178c533f15504d505cae046a17918de26d7a165f3771add61ee90d4baecd5a6b0ffcc7b9d009\"}","service":"api_gateway","timestamp":"2025-12-31T11:00:29.708Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T11:00:33.383Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User already exists\"}","service":"api_gateway","timestamp":"2025-12-31T11:00:33.466Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T11:00:45.384Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User already exists\"}","service":"api_gateway","timestamp":"2025-12-31T11:00:45.471Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T11:00:47.642Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User already exists\"}","service":"api_gateway","timestamp":"2025-12-31T11:00:47.719Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T11:01:25.348Z"}
+{"level":"error","message":"proxy error ","service":"api_gateway","timestamp":"2025-12-31T11:01:25.352Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T16:33:27.384Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T16:33:27.386Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:42:46.393Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User registration failed\"}","service":"api_gateway","timestamp":"2025-12-31T16:42:46.505Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:43:51.472Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User registration failed\"}","service":"api_gateway","timestamp":"2025-12-31T16:43:51.601Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:45:04.936Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User login failed\"}","service":"api_gateway","timestamp":"2025-12-31T16:45:05.121Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:47:18.984Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User login failed\"}","service":"api_gateway","timestamp":"2025-12-31T16:47:19.109Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:47:20.988Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User login failed\"}","service":"api_gateway","timestamp":"2025-12-31T16:47:21.096Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T16:48:31.832Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcxOTk3MTIsImV4cCI6MTc2NzIwMzMxMn0.iJ_idoapfMYK_Akjhents47tkZqSNFSFft-EusLwXH0\",\"refreshToken\":\"856590acbd1e42cda646d013e869571fdb7ef313ddcfd7a5688422a25f0c28f3d941395e1b1924e8\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2025-12-31T16:48:32.106Z"}
+{"level":"info","message":"POST /v1/auth/register","service":"api_gateway","timestamp":"2025-12-31T17:05:56.411Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"User already exists\"}","service":"api_gateway","timestamp":"2025-12-31T17:05:56.615Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T17:06:01.477Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyMDA3NjEsImV4cCI6MTc2NzIwNDM2MX0.SX-8wf0BoyfZbKVWQg3XsXs8tMLMaj0ZGGW1vtwD3qI\",\"refreshToken\":\"d401de92c8e4cac2700a47e10f098de34b68b9d2c2c2c6dcd3aeb9b411d221ae6fdab2d039d8673d\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2025-12-31T17:06:01.731Z"}
+{"level":"info","message":"POST /v1/auth/refresh-token","service":"api_gateway","timestamp":"2025-12-31T17:06:47.608Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"Refresh token failed\"}","service":"api_gateway","timestamp":"2025-12-31T17:06:47.897Z"}
+{"level":"info","message":"POST /v1/auth/refresh-token","service":"api_gateway","timestamp":"2025-12-31T17:07:42.905Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyMDA4NjMsImV4cCI6MTc2NzIwNDQ2M30._9DODyj6SLVs0SB3GtPBaSWLA0SMD9JXhEL3lG9u4MM\",\"refreshToken\":\"4f57689887c205999a777abc2cbaf9c1a6a4b555e0790da496e8b529eef9cd4788ac168d30ca0c5d\"}","service":"api_gateway","timestamp":"2025-12-31T17:07:43.262Z"}
+{"level":"info","message":"POST /v1/auth/logout","service":"api_gateway","timestamp":"2025-12-31T17:08:12.862Z"}
+{"level":"info","message":"proxy response {\"success\":false,\"message\":\"Logout failed\"}","service":"api_gateway","timestamp":"2025-12-31T17:08:12.964Z"}
+{"level":"info","message":"POST /v1/auth/logout","service":"api_gateway","timestamp":"2025-12-31T17:08:27.339Z"}
+{"level":"info","message":"proxy response {\"success\":true,\"message\":\"User logged out successfully\"}","service":"api_gateway","timestamp":"2025-12-31T17:08:30.413Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:07.740Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:07.745Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:09.836Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:09.837Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:22.299Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:22.301Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:24.736Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:24.738Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:27.996Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:27.999Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:31:59.412Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:31:59.418Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:33:35.221Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:33:35.223Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:33:42.108Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:33:42.110Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:33:44.541Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:33:44.543Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:29.324Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:29.327Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:34.021Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:34.023Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:39.092Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:39.094Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:41.575Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:41.576Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:45.434Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:45.436Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:48.597Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:48.600Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:54.577Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:54.579Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:34:59.021Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:34:59.023Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:00.339Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:00.341Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:03.704Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:03.708Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:09.072Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:09.074Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:11.193Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:11.195Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:15.131Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:15.132Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:24.307Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:24.309Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:27.656Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:27.658Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:32.334Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:32.337Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:35.986Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:35.988Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:38.781Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:38.783Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:35:41.353Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:35:41.355Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:03.120Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:03.123Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:04.113Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:04.115Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:05.852Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:05.854Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:11.717Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:11.719Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:13.616Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:13.617Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:24.432Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:24.434Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:25.751Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:25.752Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:28.025Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:28.027Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:29.175Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:29.176Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:31.246Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:31.248Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:33.922Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:33.925Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:35.009Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:35.011Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:36.271Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:36.273Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:41.873Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:41.875Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:43.221Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:43.223Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:44.938Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:44.940Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:48.186Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:48.189Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:51.718Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:51.719Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:55.050Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:55.052Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:38:59.410Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:38:59.412Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:00.769Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:00.771Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:02.741Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:02.743Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:12.202Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:12.203Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:15.811Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:15.814Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:30.828Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:30.830Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:35.699Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:35.701Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:36.923Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:36.925Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:39.560Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:39.561Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:42.332Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:42.334Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:43.907Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:43.909Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:47.122Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:47.124Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:48.759Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:48.761Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:39:50.182Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:39:50.183Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:08.311Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:08.313Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:10.325Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:10.327Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:12.860Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:12.861Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:14.964Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:14.966Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:27.539Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:27.540Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:29.931Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:29.934Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:55.765Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:55.767Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:40:58.590Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:40:58.593Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:03.830Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:03.832Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:05.044Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:05.046Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:07.340Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:07.342Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:09.016Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:09.018Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:18.562Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:18.564Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:22.530Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:22.532Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:23.774Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:23.776Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:26.335Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:26.337Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:27.930Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:27.931Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:28.843Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:28.845Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:30.010Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:30.012Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:31.062Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:31.066Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:33.300Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:33.301Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:36.010Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:36.012Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:41.368Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:41.370Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:43.794Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:43.796Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:46.022Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:46.024Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:41:48.765Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:41:48.768Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:11.009Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:11.011Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:11.986Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:11.988Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:30.584Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:30.587Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:33.811Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:33.812Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:37.059Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:37.061Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:42:46.481Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:42:46.483Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:43:50.303Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:43:50.306Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:43:51.288Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:43:51.289Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:43:53.389Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:43:53.391Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:44:10.801Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:44:10.804Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:44:23.471Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:44:23.491Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:45:16.246Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:45:16.248Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:45:20.720Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:45:20.722Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:46:16.537Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:46:16.541Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:46:29.974Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:46:29.976Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:46:32.227Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:46:32.229Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:46:37.387Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:46:37.390Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:47:49.702Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:47:49.704Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:47:55.076Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:47:55.078Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:48:02.973Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:48:02.976Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:48:11.689Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:48:11.692Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:48:33.612Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:48:33.614Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:48:34.507Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:48:34.509Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:49:27.048Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:49:27.051Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:49:27.051Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:49:30.667Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:49:30.669Z"}
+{"level":"info","message":"post service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:49:30.670Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:49:33.939Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:49:33.941Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2025-12-31T18:49:33.941Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:52:00.699Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:52:48.358Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:52:51.605Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:52:53.079Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:54:43.928Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2025-12-31T18:55:04.141Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2025-12-31T18:55:04.143Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2025-12-31T18:55:04.143Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:55:29.655Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","content-length":"8","content-type":"application/json","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"873522f4-4d72-443e-96a9-884f8d1f514c","service":"api_gateway","timestamp":"2025-12-31T18:55:29.656Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2025-12-31T18:56:05.878Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyMDczNjYsImV4cCI6MTc2NzIxMDk2Nn0.ijO1IV2WAW4ObH_dipY0MxkXPJU98LV15KrXJTFTpxk\",\"refreshToken\":\"f939e382eb0edc002a10e9261af782b86675d4c663aa1918018142f257b3e571018e4a01a6e63064\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2025-12-31T18:56:06.172Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:56:40.054Z"}
+{"level":"info","message":"proxy response {\"message\":\"Failed to create post\"}","service":"api_gateway","timestamp":"2025-12-31T18:56:40.077Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:58:20.399Z"}
+{"level":"info","message":"proxy response {\"message\":\"Failed to create post\"}","service":"api_gateway","timestamp":"2025-12-31T18:58:20.427Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2025-12-31T18:59:21.215Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"_id\":\"6955728974e32bd20e89da74\",\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2025-12-31T18:59:21.299Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T13:11:58.837Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T13:11:58.838Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T13:11:58.839Z"}
+{"level":"info","message":"POST /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:12:23.920Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyMDczNjYsImV4cCI6MTc2NzIxMDk2Nn0.ijO1IV2WAW4ObH_dipY0MxkXPJU98LV15KrXJTFTpxk","cache-control":"no-cache","connection":"keep-alive","content-length":"22","content-type":"application/json","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"2b4435fd-40c1-4b90-b4a9-a3969ca3b456","service":"api_gateway","timestamp":"2026-01-01T13:12:23.922Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2026-01-01T13:12:32.219Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyNzMxNTMsImV4cCI6MTc2NzI3Njc1M30.YXIXWDCYwtBgvb_4fQ30_WSTt7nd2XVEy9fO4kTLz_U\",\"refreshToken\":\"6cf14cfd2eb4ecebb45e7a890104538696bfe8971bcb40f604c6474500c08a016a390467769c14f9\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2026-01-01T13:12:34.741Z"}
+{"level":"info","message":"POST /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:12:50.015Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /api/posts/get-post</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T13:12:50.035Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2026-01-01T13:13:33.811Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyNzMyMTMsImV4cCI6MTc2NzI3NjgxM30.zphe4sC8oUeIyfNYnhZ8SElQXpwjDg_aCKm-pNRkiUY\",\"refreshToken\":\"025e4c6503a6d838c7e5dc63640be0e89655bb5ea2abf98cab05777646fab4962f1327a1d44e20ce\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2026-01-01T13:13:34.105Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:15:06.091Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"_id\":\"6956735ac78adf1bc3e1d903\",\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T13:15:06.201Z"}
+{"level":"info","message":"POST /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:15:33.956Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /api/posts/get-post</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T13:15:33.963Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:16:28.826Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":2,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:16:29.012Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:16:56.081Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":2,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:16:56.090Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:18:13.055Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":2,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:18:13.067Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:23:19.447Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"57f0f684-a20f-4be6-9517-374c6e54768e","service":"api_gateway","timestamp":"2026-01-01T13:23:19.448Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:23:25.149Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"6889e7f4-5b46-4321-b4cf-e91d8c08eec6","service":"api_gateway","timestamp":"2026-01-01T13:23:25.149Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:24:05.755Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/posts/create-post</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T13:24:05.779Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:24:11.802Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"_id\":\"6956757b7cd001fec79dc0c7\",\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T13:24:11.871Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:24:18.950Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"eb6150dd-f335-425f-9118-35c55d0b4289","service":"api_gateway","timestamp":"2026-01-01T13:24:18.951Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:24:28.919Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:24:29.100Z"}
+{"level":"info","message":"GET /v1/posts/get-post","service":"api_gateway","timestamp":"2026-01-01T13:24:36.217Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:24:36.221Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:34:37.396Z"}
+{"level":"info","message":"proxy response {\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0}","service":"api_gateway","timestamp":"2026-01-01T13:34:37.513Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:34:40.719Z"}
+{"level":"info","message":"proxy response {\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0}","service":"api_gateway","timestamp":"2026-01-01T13:34:40.725Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:35:22.633Z"}
+{"level":"info","message":"proxy response {\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0}","service":"api_gateway","timestamp":"2026-01-01T13:35:22.638Z"}
+{"level":"info","message":"POST /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:41:04.630Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /api/posts/get-post/6956757b7cd001fec79dc0c7</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T13:41:04.647Z"}
+{"level":"info","message":"DELETE /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:41:16.682Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot DELETE /api/posts/get-post/6956757b7cd001fec79dc0c7</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T13:41:16.694Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:41:36.813Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T13:41:36.899Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:41:42.923Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:41:43.106Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:42:28.068Z"}
+{"level":"info","message":"proxy response {\"getPost\":{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T13:42:28.175Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:42:38.641Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:42:38.648Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:43:06.703Z"}
+{"level":"info","message":"proxy response {\"getPost\":{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T13:43:06.812Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:43:11.440Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:43:11.444Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:43:13.429Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:43:13.433Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:43:21.504Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:43:21.596Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:43:23.950Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:43:24.021Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:43:27.962Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:43:28.103Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:43:32.186Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:43:32.191Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956757b7cd001fec79dc0c7","service":"api_gateway","timestamp":"2026-01-01T13:44:00.509Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:44:00.593Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:44:04.791Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956757b7cd001fec79dc0c7\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:24:11.806Z\",\"updatedAt\":\"2026-01-01T13:24:11.806Z\",\"__v\":0},{\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:44:04.796Z"}
+{"level":"info","message":"GET /v1/posts/get-post/6956735ac78adf1bc3e1d903","service":"api_gateway","timestamp":"2026-01-01T13:44:21.516Z"}
+{"level":"info","message":"proxy response {\"_id\":\"6956735ac78adf1bc3e1d903\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:15:06.102Z\",\"updatedAt\":\"2026-01-01T13:15:06.102Z\",\"__v\":0}","service":"api_gateway","timestamp":"2026-01-01T13:44:21.610Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956735ac78adf1bc3e1d903","service":"api_gateway","timestamp":"2026-01-01T13:44:28.984Z"}
+{"level":"info","message":"proxy response {\"message\":\"Failed to delete post\"}","service":"api_gateway","timestamp":"2026-01-01T13:44:29.063Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956735ac78adf1bc3e1d903","service":"api_gateway","timestamp":"2026-01-01T13:45:01.009Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:45:01.113Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:46:51.860Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:46:52.042Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:46:58.605Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"_id\":\"69567ad20b0d69baeeee6daf\",\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T13:46:58.706Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:47:03.884Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:47:03.888Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:47:07.353Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:47:07.356Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:47:10.066Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:47:10.069Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:48:02.269Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:48:02.289Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:48:04.971Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:48:04.974Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:49:59.071Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:49:59.088Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:50:22.381Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:50:22.388Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:50:25.842Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:50:25.846Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:51:29.103Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":1,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:51:29.126Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:51:50.585Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"_id\":\"69567bf673cdcddbcb5a02e8\",\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T13:51:50.689Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:51:55.708Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:51:55.876Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:52:04.178Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:52:04.182Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T13:52:13.978Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"pppp\",\"mediaIds\":[],\"_id\":\"69567c0d73cdcddbcb5a02ec\",\"createdAt\":\"2026-01-01T13:52:13.982Z\",\"updatedAt\":\"2026-01-01T13:52:13.982Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T13:52:14.051Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:52:18.231Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"69567c0d73cdcddbcb5a02ec\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"pppp\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:52:13.982Z\",\"updatedAt\":\"2026-01-01T13:52:13.982Z\",\"__v\":0},{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":4,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:52:18.385Z"}
+{"level":"info","message":"GET /v1/posts/get-post/69567c0d73cdcddbcb5a02ec","service":"api_gateway","timestamp":"2026-01-01T13:52:34.349Z"}
+{"level":"info","message":"proxy response {\"_id\":\"69567c0d73cdcddbcb5a02ec\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"pppp\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:52:13.982Z\",\"updatedAt\":\"2026-01-01T13:52:13.982Z\",\"__v\":0}","service":"api_gateway","timestamp":"2026-01-01T13:52:34.428Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/69567c0d73cdcddbcb5a02ec","service":"api_gateway","timestamp":"2026-01-01T13:52:42.080Z"}
+{"level":"info","message":"proxy response {\"getPost\":{\"_id\":\"69567c0d73cdcddbcb5a02ec\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"pppp\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:52:13.982Z\",\"updatedAt\":\"2026-01-01T13:52:13.982Z\",\"__v\":0},\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T13:52:42.166Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T13:52:47.397Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T13:52:47.558Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/69567c0d73cdcddbcb5a02ec","service":"api_gateway","timestamp":"2026-01-01T13:57:44.378Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post not found\"}","service":"api_gateway","timestamp":"2026-01-01T13:57:46.855Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:04:13.030Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:04:13.032Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:04:13.032Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:04:16.054Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:04:16.056Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:04:16.056Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:04:23.887Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:04:23.889Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:04:23.889Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:04:33.202Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:04:33.206Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:04:33.206Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:05:07.229Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:05:07.231Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:05:07.232Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:05:12.324Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:05:12.326Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:05:12.326Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:05:19.431Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:05:19.433Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:05:19.434Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:05:27.594Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:05:27.596Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:05:27.596Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:05:49.338Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:05:49.340Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:05:49.341Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:06:22.289Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:06:22.291Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:06:22.291Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:06:24.675Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:06:24.677Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:06:24.678Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:06:24.678Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:07:42.483Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:07:42.486Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:07:42.486Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:07:42.486Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:07:51.280Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:07:51.282Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:07:51.282Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:07:51.282Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:07:52.773Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:07:52.774Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:07:52.774Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:07:52.774Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:07:56.404Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:07:56.406Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:07:56.406Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:07:56.406Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:07:58.192Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:07:58.194Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:07:58.194Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:07:58.194Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:01.207Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:01.208Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:01.208Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:01.209Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:14.050Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:14.053Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:14.053Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:14.053Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:15.112Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:15.113Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:15.113Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:15.113Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:17.962Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:17.965Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:17.965Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:17.965Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:21.722Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:21.725Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:21.725Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:21.725Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:27.647Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:27.649Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:27.649Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:27.649Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:31.691Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:31.692Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:31.692Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:31.693Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:08:35.172Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:08:35.177Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:08:35.177Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:08:35.177Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:09:02.049Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:09:02.051Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:09:02.051Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:09:02.051Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:09:05.225Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:09:05.226Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:09:05.226Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:09:05.226Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:10:04.202Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:10:04.204Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:10:04.204Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:10:04.204Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:10:14.017Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:10:14.019Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:10:14.019Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:10:14.019Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:10:21.047Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:10:21.049Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:10:21.049Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:10:21.050Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:10:26.205Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:10:26.207Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:10:26.207Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:10:26.207Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T15:12:39.520Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T15:12:39.522Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T15:12:39.522Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T15:12:39.522Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T16:43:23.409Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T16:43:23.410Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T16:43:23.410Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T16:43:23.411Z"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2026-01-01T16:45:24.870Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyODU5MjUsImV4cCI6MTc2NzI4OTUyNX0.ivfqIGCmmHiglTHXgeXDEzEc5Sq27IJW8BKx5HwMzsA\",\"refreshToken\":\"fc235fa97e7c13b199c6d5e1d1fd4f9ab1b58c0382d7ad6312444271f3683cc10eb60ca0e780000b\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2026-01-01T16:45:25.108Z"}
+{"level":"info","message":"POST /v1/media/uploads","service":"api_gateway","timestamp":"2026-01-01T16:47:01.316Z"}
+{"level":"error","message":"proxy error Cannot read properties of undefined (reading 'startsWith')","service":"api_gateway","timestamp":"2026-01-01T16:47:01.322Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T16:48:46.141Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T16:48:46.143Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T16:48:46.143Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T16:48:46.144Z"}
+{"level":"info","message":"POST /v1/media/uploads","service":"api_gateway","timestamp":"2026-01-01T16:48:50.562Z"}
+{"level":"error","message":"proxy error Cannot read properties of undefined (reading 'startsWith')","service":"api_gateway","timestamp":"2026-01-01T16:48:50.565Z"}
+{"level":"info","message":"POST /v1/media/uploads","service":"api_gateway","timestamp":"2026-01-01T16:50:14.563Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /api/media/uploads</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T16:50:14.575Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T16:51:23.773Z"}
+{"level":"info","message":"proxy response {\"message\":\"Failed to upload media\"}","service":"api_gateway","timestamp":"2026-01-01T16:51:23.782Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T16:52:04.811Z"}
+{"level":"info","message":"proxy response {\"message\":\"Media uploaded successfully\",\"media\":{\"publicId\":\"qbg7qvx13a55kxzvgnqz\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767286328/qbg7qvx13a55kxzvgnqz.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"_id\":\"6956a639d0877639ce10d164\",\"createdAt\":\"2026-01-01T16:52:09.454Z\",\"updatedAt\":\"2026-01-01T16:52:09.454Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T16:52:09.561Z"}
+{"level":"info","message":"POST /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:04:57.612Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyODU5MjUsImV4cCI6MTc2NzI4OTUyNX0.ivfqIGCmmHiglTHXgeXDEzEc5Sq27IJW8BKx5HwMzsA","cache-control":"no-cache","connection":"keep-alive","content-length":"76708","content-type":"multipart/form-data; boundary=--------------------------822651286018072458590404","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"5aa2c306-ef5e-4c5e-a153-151b55b119cd","service":"api_gateway","timestamp":"2026-01-01T18:04:57.620Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2026-01-01T18:05:07.520Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTA3MDcsImV4cCI6MTc2NzI5NDMwN30.BcSVg3nxGnlN_4TUxjMY9sH9myCJL5yn0vcES97aOQ0\",\"refreshToken\":\"fa3c23808039ae7776bd55efcfb0983af22c9a5c0a6724b5a7db043c7c64e77f710e45c8bd39d563\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2026-01-01T18:05:07.811Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:05:21.034Z"}
+{"level":"info","message":"proxy response {}","service":"api_gateway","timestamp":"2026-01-01T18:05:21.110Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:06:19.621Z"}
+{"level":"info","message":"proxy response {}","service":"api_gateway","timestamp":"2026-01-01T18:06:19.701Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:07:17.617Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"7cccdbbc-4694-44b1-af62-1cc532a95202","service":"api_gateway","timestamp":"2026-01-01T18:07:17.617Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:07:23.669Z"}
+{"level":"error","message":"proxy error Cannot read properties of undefined (reading 'startsWith')","service":"api_gateway","timestamp":"2026-01-01T18:07:23.671Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:07:45.751Z"}
+{"level":"error","message":"proxy error Cannot read properties of undefined (reading 'startsWith')","service":"api_gateway","timestamp":"2026-01-01T18:07:45.754Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:07:49.944Z"}
+{"level":"info","message":"proxy response {}","service":"api_gateway","timestamp":"2026-01-01T18:07:50.012Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T18:08:00.188Z"}
+{"level":"info","message":"proxy response {\"message\":\"Media uploaded successfully\",\"media\":{\"publicId\":\"simekk1lu6vkjbx0i2bn\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767290883/simekk1lu6vkjbx0i2bn.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"_id\":\"6956b803e0454dec120b5ea1\",\"createdAt\":\"2026-01-01T18:08:03.642Z\",\"updatedAt\":\"2026-01-01T18:08:03.642Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T18:08:03.716Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:08:25.664Z"}
+{"level":"error","message":"proxy error Cannot read properties of undefined (reading 'startsWith')","service":"api_gateway","timestamp":"2026-01-01T18:08:25.666Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:09:52.363Z"}
+{"level":"info","message":"proxy response {}","service":"api_gateway","timestamp":"2026-01-01T18:09:52.440Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:12:07.639Z"}
+{"level":"info","message":"proxy response {\"result\":[{\"_id\":\"6956a639d0877639ce10d164\",\"publicId\":\"qbg7qvx13a55kxzvgnqz\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767286328/qbg7qvx13a55kxzvgnqz.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T16:52:09.454Z\",\"updatedAt\":\"2026-01-01T16:52:09.454Z\",\"__v\":0},{\"_id\":\"6956b803e0454dec120b5ea1\",\"publicId\":\"simekk1lu6vkjbx0i2bn\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767290883/simekk1lu6vkjbx0i2bn.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T18:08:03.642Z\",\"updatedAt\":\"2026-01-01T18:08:03.642Z\",\"__v\":0}]}","service":"api_gateway","timestamp":"2026-01-01T18:12:07.814Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T18:45:28.863Z"}
+{"level":"info","message":"proxy response {\"message\":\"Media uploaded successfully\",\"media\":{\"publicId\":\"sgz0otcfvco7tzlq5yzm\",\"originalName\":\"dr_nanisagana.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767293133/sgz0otcfvco7tzlq5yzm.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"_id\":\"6956c0ce519e153a1ca441ff\",\"createdAt\":\"2026-01-01T18:45:34.165Z\",\"updatedAt\":\"2026-01-01T18:45:34.165Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T18:45:34.251Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T18:48:58.211Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyNzMyMTMsImV4cCI6MTc2NzI3NjgxM30.zphe4sC8oUeIyfNYnhZ8SElQXpwjDg_aCKm-pNRkiUY","cache-control":"no-cache","connection":"keep-alive","content-length":"83","content-type":"application/json","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"c224d616-bd18-4dec-9de6-62b1d6091a14","service":"api_gateway","timestamp":"2026-01-01T18:48:58.214Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T18:49:23.055Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media id\",\"mediaIds\":[\"sgz0otcfvco7tzlq5yzm\"],\"_id\":\"6956c1b3c49a63e3477a5f5c\",\"createdAt\":\"2026-01-01T18:49:23.117Z\",\"updatedAt\":\"2026-01-01T18:49:23.117Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T18:49:23.227Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T18:49:54.936Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyNzMyMTMsImV4cCI6MTc2NzI3NjgxM30.zphe4sC8oUeIyfNYnhZ8SElQXpwjDg_aCKm-pNRkiUY","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"3051739e-d67a-47fd-b7ca-8f94b9e476e1","service":"api_gateway","timestamp":"2026-01-01T18:49:54.938Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T18:50:00.215Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956c1b3c49a63e3477a5f5c\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media id\",\"mediaIds\":[\"sgz0otcfvco7tzlq5yzm\"],\"createdAt\":\"2026-01-01T18:49:23.117Z\",\"updatedAt\":\"2026-01-01T18:49:23.117Z\",\"__v\":0},{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":4,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T18:50:00.384Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T18:51:40.353Z"}
+{"level":"info","message":"proxy response {\"result\":[{\"_id\":\"6956a639d0877639ce10d164\",\"publicId\":\"qbg7qvx13a55kxzvgnqz\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767286328/qbg7qvx13a55kxzvgnqz.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T16:52:09.454Z\",\"updatedAt\":\"2026-01-01T16:52:09.454Z\",\"__v\":0},{\"_id\":\"6956b803e0454dec120b5ea1\",\"publicId\":\"simekk1lu6vkjbx0i2bn\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767290883/simekk1lu6vkjbx0i2bn.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T18:08:03.642Z\",\"updatedAt\":\"2026-01-01T18:08:03.642Z\",\"__v\":0},{\"_id\":\"6956c0ce519e153a1ca441ff\",\"publicId\":\"sgz0otcfvco7tzlq5yzm\",\"originalName\":\"dr_nanisagana.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767293133/sgz0otcfvco7tzlq5yzm.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T18:45:34.165Z\",\"updatedAt\":\"2026-01-01T18:45:34.165Z\",\"__v\":0}]}","service":"api_gateway","timestamp":"2026-01-01T18:51:40.427Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956c1b3c49a63e3477a5f5c","service":"api_gateway","timestamp":"2026-01-01T18:52:44.467Z"}
+{"level":"info","message":"proxy response {\"getpost\":{\"_id\":\"6956c1b3c49a63e3477a5f5c\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media id\",\"mediaIds\":[\"sgz0otcfvco7tzlq5yzm\"],\"createdAt\":\"2026-01-01T18:49:23.117Z\",\"updatedAt\":\"2026-01-01T18:49:23.117Z\",\"__v\":0},\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T18:52:44.803Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T19:04:23.956Z"}
+{"level":"info","message":"proxy response {\"message\":\"Media uploaded successfully\",\"media\":{\"publicId\":\"erkmrrs5iu8lecaljnrn\",\"originalName\":\"dr_nikita_bharadia.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767294269/erkmrrs5iu8lecaljnrn.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"_id\":\"6956c53dd5c8d844d7d87d38\",\"createdAt\":\"2026-01-01T19:04:29.705Z\",\"updatedAt\":\"2026-01-01T19:04:29.705Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:04:29.811Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:06:18.221Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTA3MDcsImV4cCI6MTc2NzI5NDMwN30.BcSVg3nxGnlN_4TUxjMY9sH9myCJL5yn0vcES97aOQ0","cache-control":"no-cache","connection":"keep-alive","content-length":"100","content-type":"application/json","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"310a9c9f-9f62-4239-b8dd-4549c82fbe7d","service":"api_gateway","timestamp":"2026-01-01T19:06:18.223Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"POST /v1/auth/login","service":"api_gateway","timestamp":"2026-01-01T19:06:30.141Z"}
+{"level":"info","message":"proxy response {\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTQzOTAsImV4cCI6MTc2NzI5Nzk5MH0.tqvyqtIz_8sTcio4D-xuMeHwHEHIsgFpmLY_AbhuyME\",\"refreshToken\":\"85aa223f6b3a03737385073f866d22f7a8794bb386c5bd37495c7f7f03ac92b2eaed08ada35101fb\",\"userID\":\"6955024d0b86a3c9989f73f5\"}","service":"api_gateway","timestamp":"2026-01-01T19:06:30.417Z"}
+{"level":"info","message":"POST /v1/media/upload","service":"api_gateway","timestamp":"2026-01-01T19:06:46.205Z"}
+{"level":"info","message":"proxy response {\"message\":\"Media uploaded successfully\",\"media\":{\"publicId\":\"rnryaeaqv8rwgfmcveye\",\"originalName\":\"dr_nikita_bharadia.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767294410/rnryaeaqv8rwgfmcveye.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"_id\":\"6956c5cbd5c8d844d7d87d3a\",\"createdAt\":\"2026-01-01T19:06:51.336Z\",\"updatedAt\":\"2026-01-01T19:06:51.336Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:06:51.416Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:07:03.147Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[\"6956c53dd5c8d844d7d87d38\"],\"_id\":\"6956c5d7c49a63e3477a5f61\",\"createdAt\":\"2026-01-01T19:07:03.172Z\",\"updatedAt\":\"2026-01-01T19:07:03.172Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:07:03.260Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T19:07:53.818Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956c5d7c49a63e3477a5f61\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[\"6956c53dd5c8d844d7d87d38\"],\"createdAt\":\"2026-01-01T19:07:03.172Z\",\"updatedAt\":\"2026-01-01T19:07:03.172Z\",\"__v\":0},{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":4,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T19:07:53.977Z"}
+{"level":"info","message":"DELETE /v1/posts/deletepost/6956c5d7c49a63e3477a5f61","service":"api_gateway","timestamp":"2026-01-01T19:08:26.656Z"}
+{"level":"info","message":"proxy response {\"getpost\":{\"_id\":\"6956c5d7c49a63e3477a5f61\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[\"6956c53dd5c8d844d7d87d38\"],\"createdAt\":\"2026-01-01T19:07:03.172Z\",\"updatedAt\":\"2026-01-01T19:07:03.172Z\",\"__v\":0},\"message\":\"Post deleted successfully\"}","service":"api_gateway","timestamp":"2026-01-01T19:08:26.757Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T19:09:14.234Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":3,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T19:09:14.390Z"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T19:09:25.091Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTA3MDcsImV4cCI6MTc2NzI5NDMwN30.BcSVg3nxGnlN_4TUxjMY9sH9myCJL5yn0vcES97aOQ0","cache-control":"no-cache","connection":"keep-alive","content-type":"multipart/form-data","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"bf4e31ab-8831-4fdf-83bb-c32b06f2af0d","service":"api_gateway","timestamp":"2026-01-01T19:09:25.098Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/media/get","service":"api_gateway","timestamp":"2026-01-01T19:09:33.117Z"}
+{"level":"info","message":"proxy response {\"result\":[{\"_id\":\"6956a639d0877639ce10d164\",\"publicId\":\"qbg7qvx13a55kxzvgnqz\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767286328/qbg7qvx13a55kxzvgnqz.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T16:52:09.454Z\",\"updatedAt\":\"2026-01-01T16:52:09.454Z\",\"__v\":0},{\"_id\":\"6956b803e0454dec120b5ea1\",\"publicId\":\"simekk1lu6vkjbx0i2bn\",\"originalName\":\"screenshot-mobile.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767290883/simekk1lu6vkjbx0i2bn.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T18:08:03.642Z\",\"updatedAt\":\"2026-01-01T18:08:03.642Z\",\"__v\":0},{\"_id\":\"6956c0ce519e153a1ca441ff\",\"publicId\":\"sgz0otcfvco7tzlq5yzm\",\"originalName\":\"dr_nanisagana.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767293133/sgz0otcfvco7tzlq5yzm.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T18:45:34.165Z\",\"updatedAt\":\"2026-01-01T18:45:34.165Z\",\"__v\":0},{\"_id\":\"6956c5cbd5c8d844d7d87d3a\",\"publicId\":\"rnryaeaqv8rwgfmcveye\",\"originalName\":\"dr_nikita_bharadia.png\",\"mimeType\":\"image/png\",\"url\":\"https://res.cloudinary.com/dqonlyzt0/image/upload/v1767294410/rnryaeaqv8rwgfmcveye.png\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"createdAt\":\"2026-01-01T19:06:51.336Z\",\"updatedAt\":\"2026-01-01T19:06:51.336Z\",\"__v\":0}]}","service":"api_gateway","timestamp":"2026-01-01T19:09:33.206Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T19:47:09.971Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T19:47:09.973Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T19:47:09.973Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T19:47:09.974Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T19:47:48.130Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T19:47:48.132Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T19:47:48.132Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T19:47:48.132Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T19:47:50.686Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T19:47:50.687Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T19:47:50.687Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T19:47:50.687Z"}
+{"level":"info","message":"search service running on port http://localhost:3004","service":"api_gateway","timestamp":"2026-01-01T19:47:50.688Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T19:48:09.031Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T19:48:09.034Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T19:48:09.034Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T19:48:09.034Z"}
+{"level":"info","message":"search service running on port http://localhost:3004","service":"api_gateway","timestamp":"2026-01-01T19:48:09.034Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T19:48:10.438Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T19:48:10.439Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T19:48:10.439Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T19:48:10.440Z"}
+{"level":"info","message":"search service running on port http://localhost:3004","service":"api_gateway","timestamp":"2026-01-01T19:48:10.440Z"}
+{"level":"error","message":"SyntaxError: Expected double-quoted property name in JSON at position 60 (line 4 column 1)\n    at JSON.parse (<anonymous>)\n    at parse (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/api_gateway/node_modules/body-parser/lib/types/json.js:74:19)\n    at /Users/junaid/Desktop/agenticAi/part 2/social media microservice/api_gateway/node_modules/body-parser/lib/read.js:163:18\n    at AsyncResource.runInAsyncScope (node:async_hooks:213:14)\n    at invokeCallback (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/api_gateway/node_modules/raw-body/index.js:238:16)\n    at done (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/api_gateway/node_modules/raw-body/index.js:227:7)\n    at IncomingMessage.onEnd (/Users/junaid/Desktop/agenticAi/part 2/social media microservice/api_gateway/node_modules/raw-body/index.js:287:7)\n    at IncomingMessage.emit (node:events:508:28)\n    at endReadableNT (node:internal/streams/readable:1701:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)","service":"api_gateway","timestamp":"2026-01-01T19:49:58.721Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:50:05.182Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[],\"_id\":\"6956cfedd09a3e7e92b9f41a\",\"createdAt\":\"2026-01-01T19:50:05.208Z\",\"updatedAt\":\"2026-01-01T19:50:05.208Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:50:05.580Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:54:38.184Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[],\"_id\":\"6956d0fed09a3e7e92b9f41c\",\"createdAt\":\"2026-01-01T19:54:38.190Z\",\"updatedAt\":\"2026-01-01T19:54:38.190Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:54:38.316Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:56:08.753Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi2 \",\"mediaIds\":[],\"_id\":\"6956d158d09a3e7e92b9f41e\",\"createdAt\":\"2026-01-01T19:56:08.765Z\",\"updatedAt\":\"2026-01-01T19:56:08.765Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:56:08.844Z"}
+{"level":"info","message":"POST /v1/posts/create-post","service":"api_gateway","timestamp":"2026-01-01T19:56:11.972Z"}
+{"level":"info","message":"proxy response {\"message\":\"Post created successfully\",\"post\":{\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi3 \",\"mediaIds\":[],\"_id\":\"6956d15bd09a3e7e92b9f420\",\"createdAt\":\"2026-01-01T19:56:11.976Z\",\"updatedAt\":\"2026-01-01T19:56:11.976Z\",\"__v\":0}}","service":"api_gateway","timestamp":"2026-01-01T19:56:12.043Z"}
+{"level":"info","message":"GET /v1/search","service":"api_gateway","timestamp":"2026-01-01T19:56:40.742Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"Unauthorized access attempt","postman-token":"8504c888-42ed-4d78-860d-882831472c3e","service":"api_gateway","timestamp":"2026-01-01T19:56:40.750Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/search","service":"api_gateway","timestamp":"2026-01-01T19:56:47.190Z"}
+{"level":"info","message":"proxy response {\"message\":\"Internal Server Error\"}","service":"api_gateway","timestamp":"2026-01-01T19:56:47.286Z"}
+{"level":"info","message":"GET /v1/search","service":"api_gateway","timestamp":"2026-01-01T20:00:08.867Z"}
+{"level":"info","message":"proxy response {\"message\":\"Query parameter is required\"}","service":"api_gateway","timestamp":"2026-01-01T20:00:08.879Z"}
+{"level":"info","message":"GET /v1/posts/get-post/","service":"api_gateway","timestamp":"2026-01-01T20:00:33.696Z"}
+{"level":"info","message":"proxy response {\"posts\":[{\"_id\":\"6956d15bd09a3e7e92b9f420\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi3 \",\"mediaIds\":[],\"createdAt\":\"2026-01-01T19:56:11.976Z\",\"updatedAt\":\"2026-01-01T19:56:11.976Z\",\"__v\":0},{\"_id\":\"6956d158d09a3e7e92b9f41e\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi2 \",\"mediaIds\":[],\"createdAt\":\"2026-01-01T19:56:08.765Z\",\"updatedAt\":\"2026-01-01T19:56:08.765Z\",\"__v\":0},{\"_id\":\"6956d0fed09a3e7e92b9f41c\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[],\"createdAt\":\"2026-01-01T19:54:38.190Z\",\"updatedAt\":\"2026-01-01T19:54:38.190Z\",\"__v\":0},{\"_id\":\"6956cfedd09a3e7e92b9f41a\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"mediaIds\":[],\"createdAt\":\"2026-01-01T19:50:05.208Z\",\"updatedAt\":\"2026-01-01T19:50:05.208Z\",\"__v\":0},{\"_id\":\"69567bf673cdcddbcb5a02e8\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hello\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:51:50.602Z\",\"updatedAt\":\"2026-01-01T13:51:50.602Z\",\"__v\":0},{\"_id\":\"69567ad20b0d69baeeee6daf\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"bye\",\"mediaIds\":[],\"createdAt\":\"2026-01-01T13:46:58.620Z\",\"updatedAt\":\"2026-01-01T13:46:58.620Z\",\"__v\":0},{\"_id\":\"6955728974e32bd20e89da74\",\"user\":\"6955024d0b86a3c9989f73f5\",\"content\":\"hi\",\"mediaIds\":[],\"createdAt\":\"2025-12-31T18:59:21.223Z\",\"updatedAt\":\"2025-12-31T18:59:21.223Z\",\"__v\":0}],\"totalPosts\":7,\"currentPage\":1,\"totalPages\":1}","service":"api_gateway","timestamp":"2026-01-01T20:00:33.874Z"}
+{"level":"info","message":"GET /v1/search?content=nikita_bharadi","service":"api_gateway","timestamp":"2026-01-01T20:01:00.172Z"}
+{"level":"info","message":"proxy response {\"message\":\"Query parameter is required\"}","service":"api_gateway","timestamp":"2026-01-01T20:01:00.182Z"}
+{"level":"info","message":"GET /v1/search?content=nikita_bharadi","service":"api_gateway","timestamp":"2026-01-01T20:01:02.746Z"}
+{"level":"info","message":"proxy response {\"message\":\"Query parameter is required\"}","service":"api_gateway","timestamp":"2026-01-01T20:01:02.750Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-01-01T20:06:03.810Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-01-01T20:06:03.812Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-01-01T20:06:03.812Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-01-01T20:06:03.812Z"}
+{"level":"info","message":"search service running on port http://localhost:3004","service":"api_gateway","timestamp":"2026-01-01T20:06:03.812Z"}
+{"level":"info","message":"GET /v1/search?query=nikita_bharadi","service":"api_gateway","timestamp":"2026-01-01T20:06:17.201Z"}
+{"level":"info","message":"proxy response <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/search</pre>\n</body>\n</html>\n","service":"api_gateway","timestamp":"2026-01-01T20:06:17.216Z"}
+{"level":"info","message":"GET /v1/search/posts?query=nikita_bharadi","service":"api_gateway","timestamp":"2026-01-01T20:06:26.834Z"}
+{"level":"info","message":"proxy response [{\"_id\":\"6956d0fe2c999ca1f4691a00\",\"postId\":\"6956d0fed09a3e7e92b9f41c\",\"userId\":\"6955024d0b86a3c9989f73f5\",\"content\":\"new post with media nikita_bharadi \",\"createdAt\":\"2026-01-01T19:54:38.190Z\",\"updatedAt\":\"2026-01-01T19:54:38.190Z\",\"__v\":0,\"score\":0.625}]","service":"api_gateway","timestamp":"2026-01-01T20:06:26.937Z"}
+{"level":"info","message":"GET /v1/search/posts?query=nikita_bharadi2","service":"api_gateway","timestamp":"2026-01-01T20:06:41.429Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTQzOTAsImV4cCI6MTc2NzI5Nzk5MH0.tqvyqtIz_8sTcio4D-xuMeHwHEHIsgFpmLY_AbhuyME","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"092d5ae0-9d7d-456a-bc0c-d653e477f55d","service":"api_gateway","timestamp":"2026-01-01T20:06:41.431Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"GET /v1/search/posts?query=nikita_bharadi2","service":"api_gateway","timestamp":"2026-01-01T20:06:45.039Z"}
+{"accept":"*/*","accept-encoding":"gzip, deflate, br","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MDI0ZDBiODZhM2M5OTg5ZjczZjUiLCJ1c2VybmFtZSI6Imp1bmFpZHJpeiIsImVtYWlsIjoianVuckBnbWFpbC5jb20iLCJpYXQiOjE3NjcyOTQzOTAsImV4cCI6MTc2NzI5Nzk5MH0.tqvyqtIz_8sTcio4D-xuMeHwHEHIsgFpmLY_AbhuyME","cache-control":"no-cache","connection":"keep-alive","host":"localhost:3000","level":"warn","message":"invalid token access attempt","postman-token":"0d4a447d-c31b-4d2b-9611-a4514e9495d2","service":"api_gateway","timestamp":"2026-01-01T20:06:45.040Z","user-agent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-05-25T08:57:50.099Z"}
+{"level":"info","message":"Identity service running on port http://localhost:3001","service":"api_gateway","timestamp":"2026-05-25T08:57:50.100Z"}
+{"level":"info","message":"post service running on port http://localhost:3002","service":"api_gateway","timestamp":"2026-05-25T08:57:50.101Z"}
+{"level":"info","message":"media service running on port http://localhost:3003","service":"api_gateway","timestamp":"2026-05-25T08:57:50.101Z"}
+{"level":"info","message":"search service running on port http://localhost:3004","service":"api_gateway","timestamp":"2026-05-25T08:57:50.101Z"}
+{"level":"info","message":"api gateway running on port 3000","service":"api_gateway","timestamp":"2026-05-25T09:06:48.123Z"}
